@@ -17,3 +17,36 @@ Gold | 29 Sep
 </div></b><!--EndFragment-->
 </body>
 </html>
+
+### Gantt Chart
+(image)
+
+### Scope
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-7969e848-7fff-d714-752f-dc90c47ab60a"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Pre-Alpha (prototype) | 2 player Split screen Player control system Player damage Health Object velocity
+-- | --
+Blockouts | Level design
+First Playable Build | Dash/Dodge action Load system (pick up System)1 map
+Alpha | 2 Maps Character Models Basic AssetsParticle effects
+Beta | Bug fixingAdditional game mechanicsUI3 Maps Full Asset list complete
+Gold | Final Product
+Bonus | 4 Player Local MultiplayerOnline MultiplayerSingle Player
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+### Schedule 
+Semester Class: Monday 12.30pm - 2.30pm
+Weekly meetings: Wednesday 3pm - 6pm
+
+### Programs / Development Tools
+Unity 2022.2.4 
+Maya
+Blender
+Photoshop
+Trello - https://trello.com/b/zTSIYxnb/wyzards-game-project
+Github - https://github.com/HenryKavadias/Dodge-West
