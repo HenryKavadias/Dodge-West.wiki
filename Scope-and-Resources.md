@@ -40,13 +40,13 @@ Bonus | 4 Player Local MultiplayerOnline MultiplayerSingle Player
 </html>
 
 ### Schedule 
-Semester Class: Monday 12.30pm - 2.30pm
-Weekly meetings: Wednesday 3pm - 6pm
+- Semester Class: Monday 12.30pm - 2.30pm
+- Weekly meetings: Wednesday 3pm - 6pm
 
 ### Programs / Development Tools
-Unity 2022.2.4 
-Maya
-Blender
-Photoshop
-Trello - https://trello.com/b/zTSIYxnb/wyzards-game-project
-Github - https://github.com/HenryKavadias/Dodge-West
+- Unity 2022.2.4 
+- Maya
+- Blender
+- Photoshop
+- Trello - https://trello.com/b/zTSIYxnb/wyzards-game-project
+- Github - https://github.com/HenryKavadias/Dodge-West
