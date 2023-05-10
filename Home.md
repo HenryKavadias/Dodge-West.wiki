@@ -1,7 +1,7 @@
 # Dodge West
 ![Title / Logo](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/DW-Logo.png)
 
-## Wyzards
+## Wyzards Studio
 
 ### Team Members:
 
