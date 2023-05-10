@@ -1,5 +1,7 @@
 ## Elevator Pitch
-You and your opponent(s) have run out of ammo, so throw everything you can to win the “shoot-out”. Throw whatever you can that is around you at the other person as a last stand. Battle your opponent using fruits, animals, buildings, explosive barrels, the UI, etc to hit them.
+You and your opponent(s) have run out of ammo, so throw everything you can to win the “shoot-out”. 
+
+Throw whatever you can that is around you at the other person as a last stand. Battle your opponent using fruits, animals, buildings, explosive barrels, the UI, etc to hit them.
 
 Play with who you want.
 PvP in person, online, or against AI. Low commitment, easy to pick up fun
