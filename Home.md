@@ -1,5 +1,5 @@
 # Dodge West
-![Title/Logo](https://github.com/USERNAME/REPOSITORY/)
+![Title/Logo](https://github.com/USERNAME/REPOSITORY/master/GitHub-Wiki-Images/DW-Logo.png)
 
 (Insert Image title/Logo)
 
