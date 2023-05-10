@@ -1,5 +1,5 @@
 # Dodge West
-
+![Title/Logo]
 
 (Insert Image title/Logo)
 
