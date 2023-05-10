@@ -19,7 +19,7 @@ Gold | 29 Sep
 </html>
 
 ### Gantt Chart
-(image)
+![Gantt Chart image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/GanttChart.png)
 
 ### Scope
 <html>
