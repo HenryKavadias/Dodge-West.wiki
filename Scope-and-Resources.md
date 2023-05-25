@@ -45,6 +45,7 @@ Bonus | 4 Player Local MultiplayerOnline MultiplayerSingle Player
 
 ### Programs / Development Tools
 - Unity 2022.2.4 
+- C#
 - Maya
 - Blender
 - Photoshop
