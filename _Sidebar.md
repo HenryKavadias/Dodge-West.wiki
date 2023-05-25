@@ -8,7 +8,7 @@
 
 ### [[Game and System Loops]]
 
-### [[Controls]]
+### [[Controls and Abilities]]
 
 ### [[Art Style and Influences]]
 
