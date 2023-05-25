@@ -1,0 +1,1 @@
+Todo: damage system, and pickupable object structure
