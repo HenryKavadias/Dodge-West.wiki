@@ -10,6 +10,8 @@
 
 ### [[Controls and Abilities]]
 
+### [[Machinery Systems]]
+
 ### [[Art Style and Influences]]
 
 ### [[Scope and Resources]]
