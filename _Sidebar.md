@@ -6,9 +6,9 @@
 
 ### [[Gameplay]]
 
-### [[Controls]]
+### [[Game and System Loops]]
 
-### [[Game Loops]]
+### [[Controls]]
 
 ### [[Art Style and Influences]]
 
