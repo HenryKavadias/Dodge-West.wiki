@@ -12,4 +12,16 @@ In a game about throwing objects at the other player to damage and down them, th
 ![Damage process diagram](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/DamageProcess.png)
 
 ## Pickupable Object Structure
-N/A
+All objects that can be picked up by the player in the game have the following components:
+- Rigidbody: gives the object physics
+- Velocity Damager (script): damages objects with the damageable component if it is moving fast enough to overcome the threshold
+- Trigger capsule Collider: this collider doesn't give the object its physical shape, it creates an area around the object that the player pickup script uses to pick up the object without directly looking at the model (mostly used for smaller objects)
+- Child Object (Model): this parented object holds the visual model of the object, and the "Mesh Collider" which gives the object its physical form.
+
+**Important**: objects that can be picked up by the player **must** be on the "Pickup" layer, otherwise they can't be.
+
+Pickupable Objects are structured in this way to control the size of the object model and the pivot point of the object. Ideally the object models pivot point should be centered to as close to the middle of the object as possible (this can only be controlled by the model editing software), otherwise this can cause problems / bugs with the physics.
+
+Example Screenshot (BeerBottle):
+![Object Example](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/ExampleObjectStructure.png)
+
