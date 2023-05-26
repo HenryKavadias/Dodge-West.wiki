@@ -1,5 +1,5 @@
 ## System Loops
-### Game UI and Scene Navigation (regarding to Local Multiplayer)
+### Game UI and Scene Navigation (regarding Local Multiplayer)
 ![Scene navigation](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/DodgeWest_SceneNavigation.png)
 
 ## Game Loops
