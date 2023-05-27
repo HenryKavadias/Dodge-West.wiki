@@ -11,7 +11,7 @@ Note: all movement is controlled with physics, not direct transform/position man
 - **Load Item**: Store an item in the players limited inventory. The player can throw the object on top of their inventory stack if they haven't grabbed an object.
 
 ### Throw Force calculation:
-This is done applying an impulse force to it in the direction the player is facing. The amount of force is applied is based on the total mass of the object. Force applied is controlled by a power function that alters the amount of throw Power Per Unit of mass (**ppu**) is applied to an object when thrown. Lighter objects have a higher ppu than heavier objects. This throw power function was calculated using the following guide data:
+This is done by applying an impulse force to it in the direction the player is facing. The amount of force applied is based on the total mass of the object. Force applied is controlled by a power function that alters the amount of throw Power Per Unit of mass (**ppu**) is applied to an object when thrown. Lighter objects have a higher ppu than heavier objects. This throw power function was calculated using the following guide data:
 
 | Object Mass (x)  | ppu (y) |
 | ------------- | ------------- |
