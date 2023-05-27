@@ -27,7 +27,7 @@ Power function that uses all the above data points:
 
 _y = 89.206x^-0.362_
 
-Calcuation for force applied on object: 
+Calculation for force applied on object: 
 
 _**force applied** = ppu(y) * current object mass_
 
@@ -35,7 +35,7 @@ Modified version where all ppu values have been reduced by 20 (the last data poi
 
 _y = 107.38x^-0.98_
 
-This subtracted 20 is substitued for a **flat throw power** which is also a modifiable variable: 
+This subtracted 20 is substituted for a **flat throw power** which is also a modifiable variable: 
 
 _**force applied** = (ppu(y) + **flat throw power**) * current object mass_
 
