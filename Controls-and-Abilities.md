@@ -6,7 +6,7 @@ Note: all movement is controlled with physics, not direct transform/position man
 - **Jump**: Makes the player character jump up vertically
 - **Dodge**: Makes the player character dash in the direction they are moving
 - **Crouch**: Lowers the player's perspective, halves their physical height, and reduces their movement
-- **Grab** and **Drop**: Pick up the object that you are looking, causing it to position infront of the player. Pressing the same button again will drop the object
+- **Grab** and **Drop**: Pick up the object that you are looking, causing it to position in front of the player. Pressing the same button again will drop the object
 - **Throw Object**: Throws the object the player is currently holding 
 - **Load Item**: Store an item in the players limited inventory. The player can throw the object on top of their inventory stack if they haven't grabbed an object.
 
