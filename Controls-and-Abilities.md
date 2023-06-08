@@ -1,4 +1,4 @@
-## Controls / Abilities Descriptions
+## Controls / Abilities
 Note: all movement is controlled with physics, not direct transform/position manipulation.
 
 - **Movement**: Controls the direction the player moves in
