@@ -25,3 +25,10 @@ Pickupable Objects are structured in this way to control the size of the object 
 Example Screenshot (BeerBottle):
 ![Object Example](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/ExampleObjectStructure.png)
 
+## Altering an Objects' Material to be Transparent
+When a player picks up an object it turns transparent to not block their vision, which is particularly important for larger objects.
+
+Needs work:
+(also works for object with complex model hierarchies). This is 
+done by storing copies the objects’ material for all it meshes in a list, modifying the materials 
+to be transparent, then resetting them when the object is thrown or dropped.
