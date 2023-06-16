@@ -58,5 +58,5 @@ This system works for any object structure using a standard shader, evident with
 Picked up object:
 ![Picked up object image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/BeforeComplexObjectDropped.png)
 
-Dropped object
+Dropped object:
 ![Dropped object image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/AfterComplexObjectDropped.png)
