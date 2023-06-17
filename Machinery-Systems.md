@@ -51,7 +51,7 @@ To address this, two recursion functions with foreach loops are used:
 
 This is the general system to apply and revert the material change on pickupable objects, no matter how complex their model structure is:
 
-(Transparency material recursion system image)
+![Transparency material recursion system image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/TransparencyMaterialRecursionSystem.png)
 
 This system works for any object structure using a standard shader, evident with the test object:
 
