@@ -30,7 +30,7 @@ When a player picks up an object it turns transparent (see through) to not block
 
 ![Basic object transparent change image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/Object-made-transparent-system.png)
 
-Before any changes/alterations are made to the objects material, a copy of this material is stored or referenced from a resource folder that holds all of the defualt materials (the latter solution is safer for memory regarding the same object being picked up multiple times). Once this copy is store, the material can be altered to be transparent. This is done by modifying the objects' material/texture to be transparent. This is done with two alterations to the material component in order:
+Before any changes/alterations are made to the objects material, a copy of this material is stored or referenced from a resource folder that holds all of the default materials (the latter solution is safer for memory regarding the same object being picked up multiple times). Once this copy is store, the material can be altered to be transparent. This is done by modifying the objects' material/texture to be transparent. This is done with two alterations to the material component in order:
 
 1. Change the render mode to Transparent
 2. Lower the alpha colour value (from 255 to 200, this can be lower)
@@ -41,7 +41,7 @@ While accessing and changing the materials alpha colour is straight forward, cha
 
 This class can be called from any script to change the render mode of a material. In this case, it's used in the pickup object script to change the render mode of the material attached to the model of the object that is picked up. When the object is dropped or thrown, its material is replaced with the stored copy/reference made before it was altered, reverting it back to its previous state (Note: this doesn't full work with materials that are altered at runtime, but not picked up. However, that is currently out of scope and isn't a pressing issue with the current version of the project).
 
-There is however one problem with the current solution, it doesn't account for object structure. The typical structure of a pickupable object is a parent object that holds the rigidboy and damage (script) components, and a child object that holds the model and collider components (See "beer bottle" example in previous section). The Material is always going to be attached to the child object, so it is what has to be accessed for material modification. But what if a object has multiple child object models, each with a different material. This means that we need to get a list of all the materials per model, by getting the number of childern an object has, and getting its material if it has a model, then applying the change to each material after it's copied/referenced. Finally, the last consideration is then entire structure of pickupable object, the parents' child objects might be parented not directly to the parent, but eachother. This would be done to form a structural context for the entire mode (table top has its four legs parented to it), or randomly for testing purposes:
+There is however one problem with the current solution, it doesn't account for object structure. The typical structure of a pickup able object is a parent object that holds the rigidbody and damage (script) components, and a child object that holds the model and collider components (See "beer bottle" example in previous section). The Material is always going to be attached to the child object, so it is what has to be accessed for material modification. But what if a object has multiple child object models, each with a different material. This means that we need to get a list of all the materials per model, by getting the number of children an object has, and getting its material if it has a model, then applying the change to each material after it's copied/referenced. Finally, the last consideration is the entire structure of pickup able object, the parents' child objects might be parented not directly to the parent, but each other. This would be done to form a structural context for the entire mode (table top has its four legs parented to it), or randomly for testing purposes:
 
 ![Complex object structure image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/ComplexObjectStructure.png)
 
@@ -49,7 +49,7 @@ To address this, two recursion functions with foreach loops are used:
 - First to store the original material and apply the transparency change
 - Second to revert the material change when the object is thrown/dropped
 
-This is the general system to apply and revert the material change on pickupable objects, no matter how complex their model structure is:
+This is the general system to apply and revert the material change on pickup able objects, no matter how complex their model structure is:
 
 ![Transparency material recursion system image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/TransparencyMaterialRecursionSystem.png)
 
@@ -59,4 +59,5 @@ Picked up object:
 ![Picked up object image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/BeforeComplexObjectDropped.png)
 
 Dropped object:
+
 ![Dropped object image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/AfterComplexObjectDropped.png)
