@@ -30,7 +30,7 @@ When a player picks up an object it turns transparent (see through) to not block
 
 ![Basic object transparent change image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/Object-made-transparent-system.png)
 
-Before any changes/alterations are made to the objects material, a copy of this material is stored or referenced from a resource folder that holds all of the default materials (the latter solution is safer for memory regarding the same object being picked up multiple times). Once this copy is store, the material can be altered to be transparent. This is done by modifying the objects' material/texture to be transparent. This is done with two alterations to the material component in order:
+Before any changes/alterations are made to the objects material, a copy of this material is stored or referenced from a resource folder that holds all of the default materials (the latter solution is safer for memory regarding the same object being picked up multiple times). Once this copy is stored, the material can be altered to be transparent. This is done by modifying the objects' material/texture to be transparent. This is done with two alterations to the material component in order:
 
 1. Change the render mode to Transparent
 2. Lower the alpha colour value (from 255 to 200, this can be lower)
