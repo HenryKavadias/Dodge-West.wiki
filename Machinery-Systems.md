@@ -61,3 +61,6 @@ Picked up object:
 Dropped object:
 
 ![Dropped object image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/AfterComplexObjectDropped.png)
+
+## Load System
+(Means of loading pickup able objects into the players inventory, and throwing those objects if the play isn't carrying one infront of them. This section requires further descriptions, images, and diagrams)
