@@ -25,6 +25,8 @@ Pickupable Objects are structured in this way to control the size of the object 
 Example Screenshot (BeerBottle):
 ![Object Example](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/ExampleObjectStructure.png)
 
+(add stuff about highlight script)
+
 ## Altering an Objects' Material to be Transparent
 When a player picks up an object it turns transparent (see through) to not block their vision, which is particularly important for larger objects. The system required for this mechanic are as follows:
 
