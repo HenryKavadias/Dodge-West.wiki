@@ -1,5 +1,4 @@
 ## Damage System
-
 Damage application in the game is managed by 3 key object components (scripts):
 - Damager
 - Damageable
@@ -64,4 +63,22 @@ Dropped object:
 ![Dropped object image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/AfterComplexObjectDropped.png)
 
 ## Load System
-(Means of loading pickup able objects into the players inventory, and throwing those objects if the play isn't carrying one infront of them. This section requires further descriptions, images, and diagrams)
+The player is able to "load" objects into their inventory, which they can then throw if they aren't already holding an object infront of them. There are 3 different restrictions place on the players ability to load items:
+- Item limit: can only carry a set number of items
+- Carry Capacity: the mass of all the items in the list is track which can't exceed the player carry limit
+- Unloadable Objects: Objects that aren't marked (with a boolean variable) as "loadable" can't be loaded, but can still be picked up
+
+When an object is loaded, a reference of it is added to the players inventory list. It is then disabled, meaning nothing else can interact with the object. 
+
+When the object is thrown from the players inventory, it is reposition and enabled at the players pickup point, then the throw force is applied to it. The object is also removed from the player inventory reference list.
+
+When a player dies, they drop all the objects in their inventory. Effectively repositioning and enabling them on the players body.
+
+Objects that are loadable are highlighted in Green:
+![LoadableHighlight Image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/LoadableHighlight.png)
+
+Objects that aren't loadable are highlighted in Red:
+![UnloadableHighlight Image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/UnloadableHighlight.png)
+
+The typical interactive process the player follows when loading objects into their inventory follows as such:
+![Load System Process diagram](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/LoadSystemUseabilityDiagram.png)
