@@ -56,6 +56,7 @@ This is the general system to apply and revert the material change on pickup abl
 This system works for any object structure using a standard shader, evident with the test object:
 
 Picked up object:
+
 ![Picked up object image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/BeforeComplexObjectDropped.png)
 
 Dropped object:
@@ -75,10 +76,13 @@ When the object is thrown from the players inventory, it is reposition and enabl
 When a player dies, they drop all the objects in their inventory. Effectively repositioning and enabling them on the players body.
 
 Objects that are loadable are highlighted in Green:
+
 ![LoadableHighlight Image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/LoadableHighlight.png)
 
 Objects that aren't loadable are highlighted in Red:
+
 ![UnloadableHighlight Image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/UnloadableHighlight.png)
 
 The typical interactive process the player follows when loading objects into their inventory follows as such:
+
 ![Load System Process diagram](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/LoadSystemUseabilityDiagram.png)
