@@ -16,6 +16,7 @@ All objects that can be picked up by the player in the game have the following c
 - Rigidbody: gives the object physics
 - Velocity Damager (script): damages objects with the damageable component if it is moving fast enough to overcome the threshold
 - Trigger capsule Collider: this collider doesn't give the object its physical shape, it creates an area around the object that the player pickup script uses to pick up the object without directly looking at the model (mostly used for smaller objects)
+- Outline Script: creates an outline around the object model, which is switched on when the player is looking at the object. This uses the free asset Quick Outline from the Unity Asset Store: https://assetstore.unity.com/packages/tools/particles-effects/quick-outline-115488
 - Child Object (Model): this parented object holds the visual model of the object, and the "Mesh Collider" which gives the object its physical form.
 
 **Important**: objects that can be picked up by the player **must** be on the "Pickup" layer, otherwise they can't be.
@@ -24,8 +25,6 @@ Pickupable Objects are structured in this way to control the size of the object 
 
 Example Screenshot (BeerBottle):
 ![Object Example](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/ExampleObjectStructure.png)
-
-(add stuff about highlight script)
 
 ## Altering an Objects' Material to be Transparent
 When a player picks up an object it turns transparent (see through) to not block their vision, which is particularly important for larger objects. The system required for this mechanic are as follows:
