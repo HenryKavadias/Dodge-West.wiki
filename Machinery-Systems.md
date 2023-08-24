@@ -16,14 +16,24 @@ All objects that can be picked up by the player in the game have the following c
 - Velocity Damager (script): damages objects with the damageable component if it is moving fast enough to overcome the threshold
 - Trigger capsule Collider: this collider doesn't give the object its physical shape, it creates an area around the object that the player pickup script uses to pick up the object without directly looking at the model (mostly used for smaller objects)
 - Outline Script: creates an outline around the object model, which is switched on when the player is looking at the object. This uses the free asset Quick Outline from the Unity Asset Store: https://assetstore.unity.com/packages/tools/particles-effects/quick-outline-115488
-- Child Object (Model): this parented object holds the visual model of the object, and the "Mesh Collider" which gives the object its physical form.
+- Child Object(s) (Model): this parented object holds the visual model of the object, and the "Mesh Collider" which gives the object its physical form.
 
-**Important**: objects that can be picked up by the player **must** be on the "Pickup" layer, otherwise they can't be.
+Objects that are damageable will also have the following components/scripts:
+- Self Velcity Damager: damages the object when it collides with any other object hard enough.
+- Damageable: allows the object to be damaged
+- Health: tracks the objects health and triggers events/functions when it reaches zero (Spawner, then Destoryer)
+- Spawner / Spawn and copy velocity: Spawns an effect or object in place of the object. If an object has a broken/fragmented variant, the Spawn and copy velocity script will be used. what it does is spawns the broken variant and copies the velocity and angular velocity of the original object onto all the fragments of the broken variant to give a more realistic break of the object. If the object doesn't have a broken variant, the regular spawner script will be used, usually to spawn a partical effect showing the player that the object has broken apart, or in the case of an explosive object, a blast wave effect.
+- Destroyer: destroys/deletes the object from the scene. Used last after the object runs out of health and has played its "OnDie" effects.
+
+**Important**: objects and their child objects that can be picked up by the player **must** be on the "Pickup" layer, otherwise they can't be.
 
 Pickupable Objects are structured in this way to control the size of the object model and the pivot point of the object. Ideally the object models pivot point should be centered to as close to the middle of the object as possible (this can only be controlled by the model editing software), otherwise this can cause problems / bugs with the physics.
 
 Example Screenshot (BeerBottle):
 ![Object Example](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/ExampleObjectStructure.png)
+
+Broken objects are structure under a single parent object that holds or the fragements. Each fragment is a pickupable object:
+![Object Example](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/BrokenObjectStructure.png)
 
 ## Altering an Objects' Material to be Transparent
 When a player picks up an object it turns transparent (see through) to not block their vision, which is particularly important for larger objects. The system required for this mechanic are as follows:
