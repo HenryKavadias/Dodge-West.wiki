@@ -26,14 +26,15 @@ Gold | 29 Sep
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-7969e848-7fff-d714-752f-dc90c47ab60a"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Pre-Alpha (prototype) | 2 player Split screen Player control system Player damage Health Object velocity
+Initial Project Scope Plan (27/03/2023):
+Pre-Alpha (prototype) | 2 Player split screen, Player control system, Player damage, Health, Object structure
 -- | --
 Blockouts | Level design
-First Playable Build | Dash/Dodge action Load system (pick up System)1 map
-Alpha | 2 Maps Character Models Basic AssetsParticle effects
-Beta | Bug fixingAdditional game mechanicsUI3 Maps Full Asset list complete
+First Playable Build | Dash/Dodge action, Load system (pick up System), 1 Map
+Alpha | 2 Maps, Character Models, Basic Assets, Particle effects
+Beta | Bug fixing, Additional game mechanics, UI, 3 Maps Full Asset list complete
 Gold | Final Product
-Bonus | 4 Player Local MultiplayerOnline MultiplayerSingle Player
+Bonus | 4 Player Local Multiplayer, Online Multiplayer, Single Player
 
 </div></b><!--EndFragment-->
 </body>
