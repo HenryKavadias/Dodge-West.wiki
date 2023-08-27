@@ -63,7 +63,7 @@ This is the general system to apply and revert the material change on pickup abl
 
 ![Transparency material recursion system image](https://github.com/HenryKavadias/Dodge-West/blob/master/GitHub-Wiki-Images/TransparencyMaterialRecursionSystem.png)
 
-This system works for any object structure using a standard shader, evident with the test object:
+This system works for any object structure using a standard shader and with objects with only 1 material, evident with the test object:
 
 Picked up object:
 
