@@ -18,9 +18,9 @@ Linkedin: https://www.linkedin.com/in/nickolas-handley-15bb61150/
 
 **Josh Grogan - Designer**
 
-**Henry Kavadias-Barnes - Lead Programer**
+**Henry Kavadias-Barnes - Lead Programmer**
 
-**Alex Zmasser - Programer**
+**Alex Zmasser - Programmer**
 
 **Oscar France - Sound Designer**
 
