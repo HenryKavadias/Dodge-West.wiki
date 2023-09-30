@@ -3,7 +3,7 @@
 ![logo](https://github.com/HenryKavadias/Dodge-West/assets/110529645/c7cf97f6-65aa-4201-812e-ebd8286f9de3)
 
 
-Wyzards is a small Game porduction gorup at Swinburn University constiting of 6 members,
+Wyzards is a small Game production group at Swinburne University consisting of 6 members,
 Our team has a wide range of skills and experience and have worked together on our main project "Dodge West" since March 2023.
 
 **Our Team**
@@ -32,10 +32,10 @@ Linkedin: https://www.linkedin.com/in/nickolas-handley-15bb61150/
 
 Our first major project, produced in 2023 and showcased at Pax Australia. 
 our team has aimed at making a fun, quick and competitive game to be played with friends, 
-Dodge West is a PVP first person party game where players will throw anything they can find to knockout their oppnent.
-Over months of development we have provided palyers with plenty of assest to be sued agaist each other, including Exposive barrels, hats, rats and even buildings.
+Dodge West is a PVP first person party game where players will throw anything they can find to knockout their opponent.
+Over months of development we have provided players with plenty of assets to be sued against each other, including Explosive barrels, hats, rats and even parts of buildings.
 
-while our art design is low polly our games visuals are opptimised for te playwer expirence, allowing players to fight with limited impairment to their field of view.
+while our art design is low polly our games visuals are optimised for the player experience, allowing players to fight with limited impairment to their field of view.
 
 Selling Points: 
 
@@ -55,7 +55,7 @@ Easy to pick up
 
 Our target audience is players who enjoy quick pace party games. The age range we are aiming for are people between 10 to 25 years of age. Players are typically those in the mood for a quick game at a house party, or want to play a few matches with some friends. Players would need access, or know a friend who has access to the necessary equipment / hardware needed to play the game.
 
-We aim to advertise to all players at Pax 2023 and via our social media accounts, the game will be avalible for download for all via our Itch.io page.
+We aim to advertise to all players at Pax 2023 and via our social media accounts, the game will be available for download for all via our Itch.io page.
 
 ![Twitter](https://github.com/HenryKavadias/Dodge-West/assets/110529645/7f76d9cb-16b5-4db5-8cd8-2ec949086c9a)
 
