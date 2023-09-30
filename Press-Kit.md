@@ -39,15 +39,13 @@ while our art design is low polly our games visuals are optimised for the player
 
 Selling Points: 
 
-Quick and chaotic game play
+- Quick and chaotic game play
 
-Low commitment
+- Low commitment
 
-PvP in person, 
+- PvP in person 
 
-online,
-
-Easy to pick up
+- Easy to pick up
 
 
 
