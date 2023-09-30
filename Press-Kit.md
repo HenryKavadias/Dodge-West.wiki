@@ -53,15 +53,15 @@ Selling Points:
 
 Our target audience is players who enjoy quick pace party games. The age range we are aiming for are people between 10 to 25 years of age. Players are typically those in the mood for a quick game at a house party, or want to play a few matches with some friends. Players would need access, or know a friend who has access to the necessary equipment / hardware needed to play the game.
 
+# **Social Media**
+
 We aim to advertise to all players at Pax 2023 and via our social media accounts, the game will be available for download for all via our Itch.io page.
 
 ![Twitter](https://github.com/HenryKavadias/Dodge-West/assets/110529645/7f76d9cb-16b5-4db5-8cd8-2ec949086c9a)
 
-
-https://www.instagram.com/dodge_west_game/
-
-https://twitter.com/Dodge_West_Game
-
+- Instagram: https://www.instagram.com/dodge_west_game/
+- Twitter (X): https://twitter.com/Dodge_West_Game
+- Itch.io: https://fiddury.itch.io/dodge-west
 
 
   
