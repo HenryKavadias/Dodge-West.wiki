@@ -9,16 +9,16 @@ Our team has a wide range of skills and experience and have worked together on o
 **Our Team**
 
 **Nickolas Handley - Producer**
-Email: laxhim123@gmail.com
-Linkedin: https://www.linkedin.com/in/nickolas-handley-15bb61150/
+- Email: laxhim123@gmail.com
+- Linkedin: https://www.linkedin.com/in/nickolas-handley-15bb61150/
 
 **Siobian O'Connell - Artist**
 
 **Josh Grogan - Designer**
 
 **Henry Kavadias-Barnes - Lead Programmer**
-Email: hkavadiasbarnes@gmail.com 
-Linkedin: https://www.linkedin.com/in/henry-kavadias-barnes/ 
+- Email: hkavadiasbarnes@gmail.com 
+- Linkedin: https://www.linkedin.com/in/henry-kavadias-barnes/ 
 
 **Alex Zmasser - Programmer**
 
