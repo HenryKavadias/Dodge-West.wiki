@@ -64,17 +64,13 @@ We aim to advertise to all players at Pax 2023 and via our social media accounts
 - Itch.io: https://fiddury.itch.io/dodge-west
 
 
-  
-![Gameplay loop](https://github.com/HenryKavadias/Dodge-West/assets/110529645/87a5db58-bd03-4274-b1d4-5b32247b86d0)
-
-
 # **Gameplay**
 
 
 
 
 
-
+![Gameplay loop](https://github.com/HenryKavadias/Dodge-West/assets/110529645/87a5db58-bd03-4274-b1d4-5b32247b86d0)
 
 
 
