@@ -15,6 +15,9 @@ Our team has a wide range of skills and experience and have worked together on o
 **Siobian O'Connell - Artist**
 
 **Josh Grogan - Designer**
+- Linkedin: https://www.linkedin.com/in/josh-grogan-8a9149293/
+- Instagram: https://www.instagram.com/_jeushh_/
+- Email: josh.grogan4@outlook.com
 
 **Henry Kavadias-Barnes - Lead Programmer**
 - Email: hkavadiasbarnes@gmail.com 
