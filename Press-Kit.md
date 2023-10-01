@@ -85,3 +85,16 @@ We aim to advertise to all players at Pax 2023 and via our social media accounts
 
 
 # **Art**
+
+![Adobe_Scan_01_Oct_2023_1_1](https://github.com/HenryKavadias/Dodge-West/assets/110529645/26aceb51-f8ad-49db-b154-e65f47ba635b)
+![Adobe_Scan_01_Oct_2023_2_1](https://github.com/HenryKavadias/Dodge-West/assets/110529645/717623de-855f-4a7a-8b8f-24b74d64b52f)
+![Screenshot 2023-10-01 135840](https://github.com/HenryKavadias/Dodge-West/assets/110529645/1fff5a5e-2bea-42d4-8a7d-5b35c72620ed)
+![Screenshot 2023-10-01 140550](https://github.com/HenryKavadias/Dodge-West/assets/110529645/82134962-a785-46b8-8b0f-443120eea4dc)
+![Screenshot 2023-10-01 140626](https://github.com/HenryKavadias/Dodge-West/assets/110529645/c0fc2e35-9557-48c1-b8bf-8feb4eb05961)
+![Screenshot 2023-10-01 135912](https://github.com/HenryKavadias/Dodge-West/assets/110529645/29fc8569-daa8-4baa-af29-3077b1462205)
+![Screenshot 2023-10-01 140026](https://github.com/HenryKavadias/Dodge-West/assets/110529645/fb582ea7-900b-4fe7-a54f-ae4a30df5610)
+![Screenshot 2023-10-01 140050](https://github.com/HenryKavadias/Dodge-West/assets/110529645/3c46ad5a-7ff8-48c9-b5af-0d2b4531fb42)
+![Screenshot 2023-10-01 140206](https://github.com/HenryKavadias/Dodge-West/assets/110529645/082bfd7a-456d-4787-b4b1-b18baa7e4206)
+![Screenshot 2023-10-01 140230](https://github.com/HenryKavadias/Dodge-West/assets/110529645/4a1c4e93-3ac2-4c76-8c4b-e088ec4c9a7a)
+
+
