@@ -25,7 +25,7 @@ Our team has a wide range of skills and experience and have worked together on o
 - Linkedin: https://www.linkedin.com/in/henry-kavadias-barnes/ 
 
 **Alex Zmasser - Programmer**
-
+- Email: Zmasseralex@gmail.com
 **Oscar France - Sound Designer**
 
 
@@ -96,5 +96,8 @@ We aim to advertise to all players at Pax 2023 and via our social media accounts
 ![Screenshot 2023-10-01 140050](https://github.com/HenryKavadias/Dodge-West/assets/110529645/3c46ad5a-7ff8-48c9-b5af-0d2b4531fb42)
 ![Screenshot 2023-10-01 140206](https://github.com/HenryKavadias/Dodge-West/assets/110529645/082bfd7a-456d-4787-b4b1-b18baa7e4206)
 ![Screenshot 2023-10-01 140230](https://github.com/HenryKavadias/Dodge-West/assets/110529645/4a1c4e93-3ac2-4c76-8c4b-e088ec4c9a7a)
+![Picture1](https://github.com/HenryKavadias/Dodge-West/assets/110529645/ed844787-8a58-4d57-8863-6516377256d2)
+![Picture2](https://github.com/HenryKavadias/Dodge-West/assets/110529645/c200b64f-d740-4d7d-991d-caf6861711c0)
+![Picture3](https://github.com/HenryKavadias/Dodge-West/assets/110529645/7305a1f6-b379-4f90-a2bc-b7a57a89f01f)
 
 
