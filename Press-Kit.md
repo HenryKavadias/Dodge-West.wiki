@@ -65,7 +65,7 @@ We aim to advertise to all players at Pax 2023 and via our social media accounts
 
 - Instagram: https://www.instagram.com/dodge_west_game/
 - Twitter (X): https://twitter.com/Dodge_West_Game
-- Itch.io: https://fiddury.itch.io/dodge-west
+- Download here (Itch.io): https://fiddury.itch.io/dodge-west
 
 
 # **Gameplay**
