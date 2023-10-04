@@ -70,7 +70,7 @@ We aim to advertise to all players at Pax 2023 and via our social media accounts
 
 # **Gameplay**
 
-(https://www.youtube.com/watch?v=oYSzKJ3RFl0 "Playtest")
+[Playtest](https://www.youtube.com/watch?v=oYSzKJ3RFl0 "Playtest")
 
 ![Gameplay loop](https://github.com/HenryKavadias/Dodge-West/assets/110529645/87a5db58-bd03-4274-b1d4-5b32247b86d0)
 
